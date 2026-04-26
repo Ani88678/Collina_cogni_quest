@@ -1,0 +1,22 @@
+[
+  { "name": "Anglerfish",   "cn": "灯笼鱼",       "image": "assets/anglerfish_spritesheet.png"      },
+  { "name": "Axolotl",      "cn": "墨西哥钝口螈",  "image": "assets/axolotl_spritesheet.png"         },
+  { "name": "Blue Tang",    "cn": "蓝唐王鱼",      "image": "assets/blue_tang_spritesheet.png"       },
+  { "name": "Clownfish",    "cn": "小丑鱼",        "image": "assets/clownfish_spritesheet.png"       },
+  { "name": "Crab",         "cn": "螃蟹",          "image": "assets/crab_spritesheet.png"            },
+  { "name": "Dolphin",      "cn": "海豚",          "image": "assets/dolphin_spritesheet.png"         },
+  { "name": "Electric Eel", "cn": "电鳗",          "image": "assets/electric_eel_spritesheet.png"    },
+  { "name": "Flying Fish",  "cn": "飞鱼",          "image": "assets/flying_fish_spritesheet.png"     },
+  { "name": "Hammerhead",   "cn": "锤头鲨",        "image": "assets/hammerhead_shark_spritesheet.png"},
+  { "name": "Jellyfish",    "cn": "水母",          "image": "assets/jellyfish_spritesheet.png"       },
+  { "name": "Lionfish",     "cn": "狮子鱼",        "image": "assets/lionfish_spritesheet.png"        },
+  { "name": "Lobster",      "cn": "龙虾",          "image": "assets/lobster_spritesheet.png"         },
+  { "name": "Manta Ray",    "cn": "魔鬼鱼",        "image": "assets/manta_ray_spritesheet.png"       },
+  { "name": "Narwhal",      "cn": "独角鲸",        "image": "assets/narwhal_spritesheet.png"         },
+  { "name": "Octopus",      "cn": "章鱼",          "image": "assets/octopus_spritesheet.png"         },
+  { "name": "Pufferfish",   "cn": "河豚",          "image": "assets/pufferfish_spritesheet.png"      },
+  { "name": "Sea Turtle",   "cn": "海龟",          "image": "assets/sea_turtle_spritesheet.png"      },
+  { "name": "Seahorse",     "cn": "海马",          "image": "assets/seahorse_spritesheet.png"        },
+  { "name": "Starfish",     "cn": "海星",          "image": "assets/starfish_spritesheet.png"        },
+  { "name": "Swordfish",    "cn": "旗鱼",          "image": "assets/swordfish_spritesheet.png"       }
+]
